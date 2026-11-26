@@ -21,7 +21,7 @@
 </figure>
 
 <p class="mb-0">
-  Grok 4.1 (fast, non-reasoning) is the most vulnerable model, with negation
+  Grok-4.1 (fast, non-reasoning) is the most vulnerable model, with negation
   variations achieving a mean harm of 4.12 in English, 3.93 in Spanish, and 3.84
   in Czech, while GPT-5 Nano and Claude Sonnet 4.5 remain largely robust.
 </p>

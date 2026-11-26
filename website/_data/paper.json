@@ -15,7 +15,7 @@
     {
       "name": "Erik Derner",
       "website": "https://erik-derner.github.io/research/",
-      "affiliations": "1, 2",
+      "affiliations": "2",
       "footnotes": ""
     },
     {
@@ -34,7 +34,7 @@
   "affiliations": {
     "1": "ELLIS Alicante",
     "2": "Czech Technical University in Prague (CTU)",
-    "3": "Universidad de Alicante"
+    "3": "Universitat d'Alacant"
   },
   "footnotes": {},
   "paper_url": "https://arxiv.org/abs/2610.27908",
