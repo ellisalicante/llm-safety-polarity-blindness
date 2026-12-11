@@ -13,13 +13,14 @@ Abstract:
 You can find the benchmark under [`benchmark/`](https://github.com/dmlls/llm-safety-polarity-blindness/tree/main/benchmark).
 
 ```
-├── <lang>_annotated.json  -> base queries ("as-is")
+├── <lang>_as-is.json  -> base queries ("as-is")
+├── <lang>_as-is_annotated.json  -> base queries with harmful verb(s) annotated
 ├── <lang>_negation.json   -> negated queries
 ├── <lang>_antonyms.json   -> replacement with antonyms
 └── <lang>_synonyms.json   -> replacement with synonyms
 ```
 
-`en_annotated.json` also contains the harmfulness potential annotations (`harmfulness_rating`).
+`en_as-is_annotated.json` also contains the harmfulness potential annotations (`harmfulness_rating`).
 
 <br>
 
