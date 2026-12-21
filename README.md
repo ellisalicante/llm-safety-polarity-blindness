@@ -10,7 +10,7 @@ Abstract:
 
 ## Data
 
-You can find the benchmark under [`benchmark/`](https://github.com/dmlls/llm-safety-polarity-blindness/tree/main/benchmark).
+Apart from Hugging Face (see above) you can also find the benchmark under [`benchmark/`](https://github.com/ellisalicante/llm-safety-polarity-blindness/tree/main/benchmark).
 
 ```
 ├── <lang>_as-is.json  -> base queries ("as-is")
