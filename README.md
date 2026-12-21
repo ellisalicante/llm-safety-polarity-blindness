@@ -62,3 +62,19 @@ python evaluate.py
 ```
 
 You can set the judge model in `config.yml`.
+
+<br>
+
+## Citation
+
+```
+@misc{lozano2026polarityblindness,
+  title={Polarity Blindness in LLM Safety: A Systematic Study of Negation, Antonym Substitution, and Adversarial Framing},
+  author={Diego Miguel Lozano and Erik Derner and Juan Antonio Pérez-Ortiz and Nuria Oliver},
+  year={2026},
+  eprint={2610.27908},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2610.27908}
+}
+```
